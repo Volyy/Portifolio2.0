@@ -1,130 +1,790 @@
-<!DOCTYPE html>
-<html lang="pt-BR">
+
+<!doctype html>
+<html lang="pt-br" data-bs-theme="dark">
 
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Formulário de Exemplo</title>
-   
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
 
-     <link href="https://cdn.jsdelivr.net/npm/froala-editor@latest/css/froala_editor.pkgd.min.css" rel="stylesheet"
-            type="text/css" /> 
-            <link rel="stylesheet" href="style.css">
+    <title>Meu Portfólio</title>
+
+    <!-- Bootstrap 5 -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+
 </head>
 
 <body>
 
-    <form action="/submit" method="POST">
+    <!-- MENU -->
+    <nav class="navbar navbar-expand-lg sticky-top py-3">
+        <div class="container">
 
-        <h3>Cadastre-se</h3>
+            <a class="navbar-brand fw-bold fs-4" href="#">
+                <span>Meu</span> Portfólio.
+            </a>
 
-        <div class="form-group">
-            <label for="nome">Nome:</label>
-            <input type="text" id="nome" name="nome" placeholder="nome completo...">
+            <button class="navbar-toggler" type="button"
+                data-bs-toggle="collapse" data-bs-target="#menu">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="menu">
+                <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-3">
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">Início</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#projetos">Projetos</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#habilidades">Skills</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#trajetoria">Trajetória</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#interesses">Interesses</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#sobre-mim">Sobre mim</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <button class="btn btn-outline-primary btn-sm"
+                        id="alternarTema">
+                        Alternar tema
+                        </button>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="btn btn-primary px-4 mt-2 mt-lg-0" href="#contato">
+                            Contato
+                        </a>
+                    </li>
+
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+
+    <!-- INÍCIO / HERO -->
+    <section class="ajuste-scroll" id="inicio">
+
+        <div class="container">
+            <div class="row align-items-center g-5">
+
+                <div class="col-lg-6">
+
+                    <span class="badge rounded-pill text-bg-info mb-3">
+                        Estudante de Desenvolvimento de Sistemas
+                    </span>
+
+                    <h1 class="display-3 fw-bold lh-sm">
+                        Coisas que construi 
+                        <span class="destaque">enquanto aprendia!!!</span>
+                    </h1>
+
+                    <p class="texto-secundario lead mt-4">
+                        Olá! Sou estudante do curso Técnico em Desenvolvimento
+                        de Sistemas no IFPR. Aqui estão presentes projetos feitos em aula!!.
+                    </p>
+
+                    <div class="d-flex flex-wrap gap-3 mt-4">
+
+                        <a href="#projetos" class="btn btn-primary btn-lg px-4">
+                            Meus projetos
+                        </a>
+
+                        <a href="#sobre-mim" class="btn btn-outline-primary btn-lg px-4">
+                            Sobre mim
+                        </a>
+
+                    </div>
+
+                </div>
+
+                <div class="col-lg-6 text-center">
+
+                    <img
+                        src="arnaldoPaisagem.jpeg"
+                        class="img-fluid rounded-4 shadow"
+                        alt="">
+
+                </div>
+
+            </div>
         </div>
 
-        <div class="form-group">
-            <label for="data_nascimento">Data de Nascimento:</label>
-            <input type="date" id="data_nascimento" name="data_nascimento" >
-        </div>
+    </section>
 
-        <div class="form-group">
-            <label for="email">Email:</label>
-            <input type="email" id="email" name="email" placeholder="e-mail...">
-        </div>
 
-        <div class="form-group">
-            <label for="telefone">telefone:</label>
-            <input type="text" id="telefone" name="telefone" placeholder="(99) 99999-9999">
-        </div>
+    <!-- ESTATÍSTICAS -->
+    <section class="py-5 ajuste-scroll" id="estatisticas">
 
-        <div class="form-group">
-            <label>area de atuação:</label>
+        <div class="container">
 
-            <label for="backend">
-                <input type="radio" id="backend" name="area de atuação" value="BACKEND">
-                Back-end
-            </label>
+            <div class="row text-center g-4">
 
-             <label for="frontend">
-                <input type="radio" id="frontend" name="area de atuação" value="FRONTEND">
-            Front-end
-            </label>
+                <div class="col-6 col-md-3 estatistica">
+                    <h2 class="display-5 fw-bold destaque">3+</h2>
+                    <p class="texto-secundario">Projetos desenvolvidos</p>
+                </div>
 
-             <label for="fullstack">
-                <input type="radio" id="fullstack" name="area de atuação" value="FULLSTACK">
-                Full-Stack
-            </label>
+                <div class="col-6 col-md-3 estatistica">
+                    <h2 class="display-5 fw-bold destaque">5+</h2>
+                    <p class="texto-secundario">Tecnologias exploradas</p>
+                </div>
 
-        </div>
+                <div class="col-6 col-md-3 estatistica">
+                    <h2 class="display-5 fw-bold destaque">2+</h2>
+                    <p class="texto-secundario">Anos de aprendizado</p>
+                </div>
 
-        <div class="form-group">
-            <label>Habilidades:</label><br>
+                <div class="col-6 col-md-3">
+                    <h2 class="display-5 fw-bold destaque">100%</h2>
+                    <p class="texto-secundario">Vontade de aprender</p>
+                </div>
 
-            <label for="html">
-                <input type="checkbox" id="html" name="habilidades" value="HTML">
-                HTML
-            </label>
-
-            <label for="css">
-                <input type="checkbox" id="css" name="habilidades" value="CSS">
-                CSS
-            </label>
-
-            <label for="js">
-                <input type="checkbox" id="js" name="habilidades" value="JS">
-                JavaScript
-            </label>
-        </div>
-
-          <div class="form-group">
-            <label>escolaridade:</label>
-
-            <label for="fundamental">
-                <input type="radio" id="fundamental" name="escolaridade" value="fundamental">
-                Ensino fundamental
-            </label>
-
-             <label for="medio">
-                <input type="radio" id="medio" name="escolaridade" value="medio">
-            Ensino medio
-            </label>
-
-             <label for="superior">
-                <input type="radio" id="superior" name="escolaridade" value="superior">
-                Ensino superior
-            </label>
+            </div>
 
         </div>
 
-        <div class="form-group">
-            <label for="pais">País:</label>
+    </section>
 
-            <select id="pais" name="pais">
-                <option value="brasil">Brasil</option>
-                <option value="argentina">Argentina</option>
-                <option value="paraguai">Paraguai</option>
-                <option value="Liechtenstein">Liechtenstein</option>
-                <option value="lituania">lituania</option>
-            </select>
+
+    <!-- PROJETOS -->
+    <section class="ajuste-scroll" id="projetos">
+
+        <div class="container">
+
+            <div class="text-center mb-5">
+
+                <h2 class="display-5 secao-titulo">
+                    O que eu <span class="destaque">desenvolvi!!!</span>
+                </h2>
+
+                <p class="texto-secundario lead">
+                    Projetos acadêmicos, feitos do zero, durante as aulas - Com muitos erros, acertos e muita vontade de
+                    aprender!
+                </p>
+
+            </div>
+
+            <div class="row g-4">
+
+                <!-- PROJETO 1 -->
+                <div class="col-md-6 col-lg-4">
+
+                    <div class="card">
+
+                        <img src="http://opengraph.githubassets.com/1/Volyy/itaipu-parquetec"
+                            class="card-img-top" alt="Desenvolvimento de sites">
+
+                        <div class="card-body p-4">
+
+                            <span class="badge badge-frontend mb-3">Frontend</span>
+
+                            <h4 class="fw-bold">Site Itaipu Parquetec</h4>
+
+                            <p class="texto-secundario my-3">
+                                Reprodução do site do itaipu Parquetec, afim de desenvolver habilidades com html e css.
+                            </p>
+
+                             <div class="d-flex gap-3">
+                                <a href="https://volyy.github.io/itaipu-parquetec/"
+                                    class="btn btn-primary flex-fill">Ver site</a>
+
+                                <a href="https://github.com/Volyy/itaipu-parquetec" class="btn btn-outline-primary ">Github</a>
+                            </div>
+
+                        </div>
+                    </div>
+
+                </div>
+
+
+                <!-- PROJETO 2 -->
+                <div class="col-md-6 col-lg-4">
+
+                    <div class="card">
+
+                        <img src="http://opengraph.githubassets.com/1/Volyy/CurriculoArnaldo"
+                            class="card-img-top" alt="Código de programação">
+
+                        <div class="card-body p-4">
+
+                            <span class="badge badge-frontend mb-3">Frontend</span>
+
+                            <h4 class="fw-bold">Curriculo Arnaldo</h4>
+
+                            <p class="texto-secundario my-3">
+                                Curriculo imaginario criado para um personagem ficticio.
+                            </p>
+
+                             <div class="d-flex gap-3">
+                                <a href="https://volyy.github.io/curriculoArnaldo/"
+                                    class="btn btn-primary flex-fill">Ver site</a>
+
+                                <a href="https://github.com/Volyy/curriculoArnaldo" class="btn btn-outline-primary ">Github</a>
+                            </div>
+
+                        </div>
+                    </div>
+
+                </div>
+
+
+                <!-- PROJETO 3 -->
+                <div class="col-md-6 col-lg-4">
+
+                    <div class="card">
+
+                        <img src="http://opengraph.githubassets.com/1/Volyy/The-Binding-of-PHP"
+                            class="card-img-top" alt="Banco de dados">
+
+                        <div class="card-body p-4">
+
+                            <span class="badge badge-backend mb-3">backend</span>
+
+                            <h4 class="fw-bold">The Binding Of PHp</h4>
+
+                            <p class="texto-secundario my-3">
+                                Jogo RPG inspirando no roguelike The Binding Of Isaac feito por programação orientada a objetos no PHP.
+                            </p>
+
+                             <a href="https://github.com/Volyy/The-Binding-of-PHP" class="btn btn-outline-primary ">Github</a>
+
+                        </div>
+                    </div>
+
+                </div>
+
+            </div>
         </div>
 
-        <div class="form-group">
-            <label for="froala-editor">Comentários:</label><br>
+    </section>
 
-             <div id="froala-editor" > </div>
-        <script type="text/javascript"
-            src="https://cdn.jsdelivr.net/npm/froala-editor@latest/js/froala_editor.pkgd.min.js"></script>
-        <script>
-                new FroalaEditor("div#froala-editor");
-        </script>
+
+    <!-- MINHAS HABILIDADES -->
+    <section class="ajuste-scroll" id="habilidades">
+
+        <div class="container">
+
+            <div class="text-center mb-5">
+
+                <h2 class="display-5 secao-titulo">
+                    Minhas <span class="destaque">habilidades</span>
+                </h2>
+
+                <p class="texto-secundario lead">
+                    Tecnologias e ferramentas que venho aprendendo durante o curso.
+                </p>
+
+            </div>
+
+            <div class="row g-4">
+
+                <!-- HTML -->
+                <div class="col-md-6 col-lg-4">
+
+                    <div class="habilidade">
+
+                        <div class="d-flex justify-content-between mb-2">
+                            <h5 class="fw-bold">HTML</h5>
+                            <span class="badge badge-frontend">Frontend</span>
+                        </div>
+
+                        <div class="progress barra-progresso">
+                            <div class="progress-bar" style="width: 75%"></div>
+                        </div>
+
+                        <small class="texto-secundario">75% de conhecimento</small>
+
+                    </div>
+
+                </div>
+
+
+                <!-- CSS -->
+                <div class="col-md-6 col-lg-4">
+
+                    <div class="habilidade">
+
+                        <div class="d-flex justify-content-between mb-2">
+                            <h5 class="fw-bold">CSS</h5>
+                            <span class="badge badge-design">Design</span>
+                        </div>
+
+                        <div class="progress barra-progresso">
+                            <div class="progress-bar" style="width: 65%"></div>
+                        </div>
+
+                        <small class="texto-secundario">65% de conhecimento</small>
+
+                    </div>
+
+                </div>
+
+
+                <!-- JAVASCRIPT -->
+                <div class="col-md-6 col-lg-4">
+
+                    <div class="habilidade">
+
+                        <div class="d-flex justify-content-between mb-2">
+                            <h5 class="fw-bold">JavaScript</h5>
+                            <span class="badge badge-frontend">Frontend</span>
+                        </div>
+
+                        <div class="progress barra-progresso">
+                            <div class="progress-bar" style="width: 45%"></div>
+                        </div>
+
+                        <small class="texto-secundario">45% de conhecimento</small>
+
+                    </div>
+
+                </div>
+
+
+                <!-- PHP -->
+                <div class="col-md-6 col-lg-4">
+
+                    <div class="habilidade">
+
+                        <div class="d-flex justify-content-between mb-2">
+                            <h5 class="fw-bold">PHP</h5>
+                            <span class="badge badge-backend">Backend</span>
+                        </div>
+
+                        <div class="progress barra-progresso">
+                            <div class="progress-bar" style="width: 85%"></div>
+                        </div>
+
+                        <small class="texto-secundario">85% de conhecimento</small>
+
+                    </div>
+
+                </div>
+
+
+                <!-- MYSQL -->
+                <div class="col-md-6 col-lg-4">
+
+                    <div class="habilidade">
+
+                        <div class="d-flex justify-content-between mb-2">
+                            <h5 class="fw-bold">MySQL</h5>
+                            <span class="badge badge-backend">Backend</span>
+                        </div>
+
+                        <div class="progress barra-progresso">
+                            <div class="progress-bar" style="width: 65%"></div>
+                        </div>
+
+                        <small class="texto-secundario">65% de conhecimento</small>
+
+                    </div>
+
+                </div>
+
+
+
+
+                <!-- BOOTSTRAP -->
+                <div class="col-md-6 col-lg-4">
+
+                    <div class="habilidade">
+
+                        <div class="d-flex justify-content-between mb-2">
+                            <h5 class="fw-bold">Bootstrap</h5>
+                            <span class="badge badge-design">Design</span>
+                        </div>
+
+                        <div class="progress barra-progresso">
+                            <div class="progress-bar" style="width: 30%"></div>
+                        </div>
+
+                        <small class="texto-secundario">30% de conhecimento</small>
+
+                    </div>
+
+                </div>
+
+                <div class="col-md-6 col-lg-4">
+
+                    <div class="habilidade">
+
+                        <div class="d-flex justify-content-between mb-2">
+                            <h5 class="fw-bold">Portugol</h5>
+                            <span class="badge badge-outros">Outros</span>
+                        </div>
+
+                        <div class="progress barra-progresso">
+                            <div class="progress-bar" style="width: 1000%"></div>
+                        </div>
+
+                        <small class="texto-secundario">1000% de conhecimento</small>
+
+                    </div>
+
+                </div>
+
+            </div>
+
         </div>
 
-        <div class="form-group">
-            <button type="submit">Enviar</button>
+    </section>
+
+
+    <!-- MINHA TRAJETÓRIA -->
+    <section class="ajuste-scroll" id="trajetoria">
+
+        <div class="container">
+
+            <div class="text-center mb-5">
+
+                <h2 class="display-5 secao-titulo">
+                    Minha <span class="destaque">trajetória</span>
+                </h2>
+
+                <p class="texto-secundario lead">
+                    Um pouco da minha evolução acadêmica e profissional.
+                </p>
+
+            </div>
+
+            <div class="row g-4">
+
+                <!-- ACONTECIMENTO 1 -->
+                <div class="col-md-6 col-lg-3">
+
+                    <div class="card trajetoria-card p-3">
+
+                        <div class="card-body">
+
+                            <span class="badge text-bg-secondary mb-3">
+                                2025
+                            </span>
+
+                            <h5 class="fw-bold">Ingresso no IFPR</h5>
+
+                            <p class="texto-secundario">
+                                Início da minha jornada no curso Técnico em
+                                Desenvolvimento de Sistema.
+                            </p>
+
+                        </div>
+                    </div>
+
+                </div>
+
+
+                <!-- ACONTECIMENTO 2 -->
+                <div class="col-md-6 col-lg-3">
+
+                    <div class="card trajetoria-card p-3">
+
+                        <div class="card-body">
+
+                            <span class="badge text-bg-secondary mb-3">
+                                2025
+                            </span>
+
+                            <h5 class="fw-bold">Curso Maker</h5>
+
+                            <p class="texto-secundario">
+                                Participação do curso maker no contraturno no IFPR.
+                            </p>
+
+                        </div>
+                    </div>
+
+                </div>
+
+
+                <!-- ACONTECIMENTO 3 -->
+                <div class="col-md-6 col-lg-3">
+
+                    <div class="card trajetoria-card p-3">
+
+                        <div class="card-body">
+
+                            <span class="badge text-bg-secondary mb-3">
+                                2025
+                            </span>
+
+                            <h5 class="fw-bold">Primeira LatinoWare</h5>
+
+                            <p class="texto-secundario">
+                                Primeira vez participando de um evento da area 
+                                , onde tive contato com diversar novas tecnologias e pessoas. 
+                            </p>
+
+                        </div>
+                    </div>
+
+                </div>
+
+
+                <!-- ACONTECIMENTO 4 -->
+                <div class="col-md-6 col-lg-3">
+
+                    <div class="card trajetoria-card recente p-3">
+
+                        <div class="card-body">
+
+                            <span class="badge text-bg-info mb-3">
+                                2026
+                            </span>
+
+                            <h5 class="fw-bold destaque">Aprofundando Tecnologias</h5>
+
+                            <p class="texto-secundario">
+                                Entrando em contatos com ferramentas mais complexas como html , css , orientação a objetos e SQL.
+                            </p>
+
+                            <span class="badge text-bg-success mt-2">
+                                Mais recente
+                            </span>
+
+                        </div>
+                    </div>
+
+                </div>
+
+            </div>
+
         </div>
-    </form>
+
+    </section>
+
+
+    <!-- ALÉM DA PROGRAMAÇÃO -->
+    
+<section id="interesses">
+    <div class="container">
+        <h2 class="titulo-secao text-center">Além da programação</h2>
+
+        <p class="text-center mb-5">
+            Conheça algumas coisas que gosto de fazer no meu tempo livre.
+        </p>
+
+        <div id="carouselInteresses" class="carousel slide"
+             data-bs-ride="carousel">
+
+            <!-- Indicadores -->
+            <div class="carousel-indicators">
+                <button type="button" data-bs-target="#carouselInteresses"
+                    data-bs-slide-to="0" class="active"
+                    aria-current="true" aria-label="Games"></button>
+
+                <button type="button" data-bs-target="#carouselInteresses"
+                    data-bs-slide-to="1" aria-label="Tecnologia"></button>
+
+                <button type="button" data-bs-target="#carouselInteresses"
+                    data-bs-slide-to="2" aria-label="Música"></button>
+
+                <button type="button" data-bs-target="#carouselInteresses"
+                    data-bs-slide-to="3" aria-label="Esportes"></button>
+            </div>
+
+            <!-- Slides -->
+            <div class="carousel-inner">
+
+                <!-- Jogos -->
+                <div class="carousel-item active">
+                    <div class="card mx-auto" style="max-width: 650px;">
+                        <img src="https://imgs.search.brave.com/ZyCgbwC9HS1WY6rMBvjYWXun4iFB54Z3pa4Tk3W97Jo/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9hc3Nl/dHMubmludGVuZG8u/Y29tL2ltYWdlL3Vw/bG9hZC9mX2F1dG8v/cV9hdXRvL2Rwcl8y/LjAvc3RvcmUvc29m/dHdhcmUvc3dpdGNo/LzcwMDEwMDAwMDAw/MDc2L2Q3ODA0OWI1/ZTZiZmMyYjBhOTIy/MzdhNTQ2MzkxMDg1/NmJkYjVhNTQ5Nzcz/YTY4ZjYwZWEyMWM2/MzJhZTdjNjM"
+                             class="card-img-top" alt="">
+
+                        <div class="card-body text-center">
+                            <h5 class="card-title">JOGOS</h5>
+                            <p class="card-text">
+                                Gosto de jogar varios jogos, principalmente jogos indies e singleplayers, focados mais na jogabilidade, sendo o meu jogo preferido The Binding Of Isacc com 450+ horas jogadas na steam.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Musicas -->
+                <div class="carousel-item">
+                    <div class="card mx-auto" style="max-width: 650px;">
+                        <img src="https://imgs.search.brave.com/vauwo6kmfqtuINpnhH2Xti6syIjitmefmVueU4fiiDE/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9pMC53/cC5jb20vd3d3LnBy/ZXRlc3NlbmNpYXMu/Y29tLmJyL3dwLWNv/bnRlbnQvdXBsb2Fk/cy8yMDI2LzA4L0Nh/cGEtUHJldGVzc2Vu/Y2lhcy0yOS0yLmpw/Zz9maXQ9NzY4LDQz/MyZzc2w9MQ"
+                             class="card-img-top" alt="">
+
+                        <div class="card-body text-center">
+                            <h5 class="card-title">MUSICA</h5>
+                            <p class="card-text">
+                                Ouço bastante música, principalmente rap, sendo alguns dos meus artistas favoritos d$luqi , Yung Lixo , Tyler de creator e meus albuns favoritos UOTOTOGOKA , 13 Lentes de um final Feliz , Validation e mais.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- dança -->
+                <div class="carousel-item">
+                    <div class="card mx-auto" style="max-width: 650px;">
+                        <img src="Trofeu Fepart.jpeg"
+                             class="card-img-top" alt="">
+
+                        <div class="card-body text-center">
+                            <h5 class="card-title">DANÇA</h5>
+                            <p class="card-text">
+                                Dancei danças tradicionais gauchas Por anos no CTG charrua , sendo campeão do FEPART (Festival Paranaense de Arte e Tradição Gaúcha) na categoria Juvenil A em 2025.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- RPG -->
+                <div class="carousel-item">
+                    <div class="card mx-auto" style="max-width: 650px;">
+                        <img src="https://imgs.search.brave.com/mmETxLuMvtg2BJR6Qmm_yPWQ2LnXOmjq83xg2NXpDBo/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9tZXNh/ZGVycGcuY29tLmJy/L3dwLWNvbnRlbnQv/dXBsb2Fkcy8yMDIx/LzEwL1JwZy1kZS1N/ZXNhLnBuZw"
+                             class="card-img-top" alt="">
+
+                        <div class="card-body text-center">
+                            <h5 class="card-title">RPG DE MESA</h5>
+                            <p class="card-text">
+                                As vezes me reuno com meus amigos onde criamos e jogamos nossos proprios RPGS explorando varios sistemas diferentes.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Botão anterior -->
+            <button class="carousel-control-prev"
+                    type="button"
+                    data-bs-target="#carouselInteresses"
+                    data-bs-slide="prev">
+                <span class="carousel-control-prev-icon"
+                      aria-hidden="true"></span>
+                <span class="visually-hidden">Anterior</span>
+            </button>
+
+            <!-- Botão próximo -->
+            <button class="carousel-control-next"
+                    type="button"
+                    data-bs-target="#carouselInteresses"
+                    data-bs-slide="next">
+                <span class="carousel-control-next-icon"
+                      aria-hidden="true"></span>
+                <span class="visually-hidden">Próximo</span>
+            </button>
+
+        </div>
+    </div>
+</section>
+
+
+
+    <!-- SOBRE MIM -->
+    <section class="ajuste-scroll" id="sobre-mim">
+
+        <div class="container">
+
+            <div class="row align-items-center g-5">
+
+                <div class="col-lg-5">
+
+                    <img src="o arnaldo por tras do ruim.jpeg"
+                        class="img-fluid rounded-4 shadow"
+                        alt="Minha foto">
+
+                </div>
+
+                <div class="col-lg-7">
+
+                    <h2 class="display-5 fw-bold">
+                        Estudante. Curioso.
+                        <span class="destaque">Sempre aprendendo.</span>
+                    </h2>
+
+                    <p class="texto-secundario mt-4">
+                        Sou estudante do curso Técnico em Desenvolvimento
+                        de Sistemas no IFPR e tenho interesse na área de
+                        tecnologia e programação.
+                    </p>
+
+                    <p class="texto-secundario">
+                        Os projetos mostrados aqui foram feitos do zero, não estão perfeitos, mas como disse o sábio, antes feito do que perfeito.
+                    </p>
+
+                    <a href="#contato" class="btn btn-primary mt-3 px-4">
+                        Entre em contato
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- CONTATO -->
+    <section class="ajuste-scroll text-center" id="contato">
+
+        <div class="container">
+
+            <h2 class="display-5 fw-bold">
+                Vamos <span class="destaque">conversar?</span>
+            </h2>
+
+            <p class="texto-secundario lead mt-3">
+                Obrigado por visitar meu portfólio!
+            </p>
+
+            <a href="mailto:seuemail@email.com"
+                class="btn btn-primary btn-lg mt-3 px-5">
+                Enviar e-mail
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <!-- RODAPÉ -->
+    <footer class="py-4">
+
+       <div class="container">
+            <marquee behavior="scroll" direction="left">
+                Feito com todo o carinho durante as aulas de Desenvolvimento Web do IFPR <span>❤️</span>
+            </marquee>
+        </div>
+
+    </footer>
+
+
+    <!-- JAVASCRIPT BOOTSTRAP -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"></script>
+
+    <script>
+    const botaoTema = document.querySelector('#alternarTema');
+    const html = document.documentElement;
+
+    botaoTema.addEventListener('click', () => {
+        const temaAtual = html.getAttribute('data-bs-theme');
+
+        html.setAttribute(
+            'data-bs-theme',
+            temaAtual === 'dark' ? 'light' : 'dark'
+        );
+    });
+</script>
 
 </body>
-
 </html>
