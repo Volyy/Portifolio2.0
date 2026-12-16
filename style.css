@@ -1,91 +1,216 @@
-@import url('https://fonts.googleapis.com/css2?family=Ubuntu:wght@300;400;500;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
 
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
+:root {
+    --roxo: #7C3AED;
+    --roxo-claro: #A78BFA;
+    --azul-escuro: #172554;
 }
 
+/* MODO CLARO */
+[data-bs-theme="light"] {
+    --cor-fundo: #F5F3FF;
+    --cor-card: #FFFFFF;
+    --cor-texto: #25213A;
+    --cor-secundaria: #6B6680;
+    --cor-borda: #DDD6FE;
+    --cor-navbar: #FFFFFF;
+}
+
+/* MODO ESCURO */
+[data-bs-theme="dark"] {
+    --cor-fundo: #111827;
+    --cor-card: #1E293B;
+    --cor-texto: #F1F5F9;
+    --cor-secundaria: #A1A1AA;
+    --cor-borda: #334155;
+    --cor-navbar: #0F172A;
+}
+
+/* CONFIGURAÇÕES GERAIS */
 body {
-    font-family: "Ubuntu", sans-serif;
-    background: url(arnaldo_paisagem.jpg) no-repeat center center fixed;
-    background-size: cover;
+    font-family: 'Poppins', sans-serif;
+    background-color: var(--cor-fundo);
+    color: var(--cor-texto);
+    transition: background-color 0.2s, color 0.2s;
 }
 
-/* Painel do formulário */
-form {
-    width: 650px;
-    min-height: 100vh;
-    float: right;
-
-    background: rgba(255, 245, 170, 0.96);
-
-    padding: 35px 45px;
-    border-left: 4px solid #e6b800;
-    box-shadow: -8px 0 30px rgba(0, 0, 0, 0.15);
+section {
+    padding: 60px 0;
 }
 
-h3 {
-    font-size: 32px;
+h1, h2, h3, h4 {
+    color: var(--cor-texto);
+}
+
+p {
+    color: var(--cor-secundaria);
+}
+
+/* MENU */
+.navbar {
+    background-color: var(--cor-navbar);
+    border-bottom: 1px solid var(--cor-borda);
+}
+
+.navbar-brand {
+    color: var(--roxo) ;
     font-weight: 700;
-    color: #8a5a00;
-    margin-bottom: 25px;
-    text-align: center;
 }
 
-.form-group {
-    margin-top: 18px;
+.nav-link {
+    color: var(--cor-texto) ;
 }
 
-label:not([for="html"], [for="css"], [for="js"]) {
-    display: block;
-    margin-bottom: 8px;
-    font-weight: 500;
-    color: #5e4200;
+.nav-link:hover {
+    color: var(--roxo) ;
 }
 
-[for="html"],
-[for="css"],
-[for="js"] {
-    margin-right: 20px;
-    color: #5e4200;
+/* TÍTULOS E DESTAQUES */
+.texto-destaque {
+    color: var(--roxo);
 }
 
-input[type="text"],
-input[type="date"],
-input[type="email"],
-select {
-    width: 100%;
-    padding: 12px;
+.titulo-secao {
+    color: var(--roxo);
+    font-weight: 600;
+    margin-bottom: 30px;
+}
 
-    border: 2px solid #f0d05c;
+/* BOTÕES */
+.btn-primary {
+    background-color: var(--roxo);
+    border-color: var(--roxo);
+}
+
+.btn-primary:hover {
+    background-color: #6D28D9;
+    border-color: #6D28D9;
+}
+
+.btn-outline-primary {
+    color: var(--roxo);
+    border-color: var(--roxo);
+}
+
+.btn-outline-primary:hover {
+    background-color: var(--roxo);
+    border-color: var(--roxo);
+    color: white;
+}
+
+/* CARDS */
+.card {
+    background-color: var(--cor-card);
+    color: var(--cor-texto);
+    border: 1px solid var(--cor-borda);
     border-radius: 10px;
-
-    background: #fffef4;
-    font-size: 15px;
-
-    transition: 0.3s;
 }
 
-
-
-
-#froala-editor {
-    width: 100%;
+.card-title {
+    color: var(--roxo);
 }
 
+.card-text {
+    color: var(--cor-secundaria);
+}
 
-button {
+/* HABILIDADES */
+.progress {
+    background-color: var(--cor-borda);
+    height: 10px;
+}
+
+.progress-bar {
+    background-color: var(--roxo);
+}
+
+/* BADGES */
+.badge-design {
+    background-color: var(--roxo);
+}
+
+.badge-frontend {
+    background-color: #1D4ED8;
+}
+
+.badge-backend {
+    background-color: var(--azul-escuro);
+}
+
+.badge-outros {
+    background-color: #0369A1;
+}
+
+/* TRAJETÓRIA */
+.trajetoria-card {
+    border-left: 4px solid var(--roxo);
+}
+
+.trajetoria-recente {
+    border: 2px solid var(--roxo);
+}
+
+/* IMAGENS */
+.card img {
     width: 100%;
-    padding: 14px;
-    border: none;
+    height: 200px;
+    object-fit: cover;
+}
+
+/* SOBRE MIM */
+.sobre-mim {
+    background-color: var(--cor-card);
+    border: 1px solid var(--cor-borda);
     border-radius: 10px;
-    color: #f5c842,;
-    font-size: 16px;
-    font-weight: bold;
+    padding: 30px;
 }
 
-button:hover {
+/* ALEM DA PROGRAMACAO */
+#carouselInteresses {
+    max-width: 850px;
+    margin: auto;
+}
 
-   background-color: #cc9200;
+#carouselInteresses .card img {
+    height: 320px;
+    object-fit: cover;
+}
+
+#carouselInteresses .carousel-indicators {
+    margin-bottom: -45px;
+}
+
+#carouselInteresses .carousel-indicators button {
+    background-color: var(--roxo);
+}
+
+#carouselInteresses .carousel-control-prev-icon,
+#carouselInteresses .carousel-control-next-icon {
+    background-color: var(--roxo);
+    border-radius: 50%;
+    padding: 20px;
+}
+
+@media (max-width: 576px) {
+    #carouselInteresses .card img {
+        height: 200px;
+    }
+}
+
+
+/* RODAPÉ */
+footer {
+    background-color: var(--cor-navbar);
+    border-top: 1px solid var(--cor-borda);
+    color: var(--cor-secundaria);
+    padding: 25px 0;
+}
+
+footer a {
+    color: var(--roxo);
+    text-decoration: none;
+}
+
+footer a:hover {
+color: var(--azul-escuro);
 }
