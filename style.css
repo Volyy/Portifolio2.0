@@ -1,0 +1,91 @@
+@import url('https://fonts.googleapis.com/css2?family=Ubuntu:wght@300;400;500;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Ubuntu", sans-serif;
+    background: url(arnaldo_paisagem.jpg) no-repeat center center fixed;
+    background-size: cover;
+}
+
+/* Painel do formulário */
+form {
+    width: 650px;
+    min-height: 100vh;
+    float: right;
+
+    background: rgba(255, 245, 170, 0.96);
+
+    padding: 35px 45px;
+    border-left: 4px solid #e6b800;
+    box-shadow: -8px 0 30px rgba(0, 0, 0, 0.15);
+}
+
+h3 {
+    font-size: 32px;
+    font-weight: 700;
+    color: #8a5a00;
+    margin-bottom: 25px;
+    text-align: center;
+}
+
+.form-group {
+    margin-top: 18px;
+}
+
+label:not([for="html"], [for="css"], [for="js"]) {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 500;
+    color: #5e4200;
+}
+
+[for="html"],
+[for="css"],
+[for="js"] {
+    margin-right: 20px;
+    color: #5e4200;
+}
+
+input[type="text"],
+input[type="date"],
+input[type="email"],
+select {
+    width: 100%;
+    padding: 12px;
+
+    border: 2px solid #f0d05c;
+    border-radius: 10px;
+
+    background: #fffef4;
+    font-size: 15px;
+
+    transition: 0.3s;
+}
+
+
+
+
+#froala-editor {
+    width: 100%;
+}
+
+
+button {
+    width: 100%;
+    padding: 14px;
+    border: none;
+    border-radius: 10px;
+    color: #f5c842,;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+button:hover {
+
+   background-color: #cc9200;
+}
